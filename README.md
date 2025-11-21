@@ -1,2 +1,1 @@
-# codealpha_tasks
-codealpha tasks for ml
+Machine learning projects
